@@ -1,0 +1,11 @@
+# This file is managed by Aftman.
+#
+# You can add tools here that you wish to use in your project.
+# To add a new tool, you can follow the instructions in the file, or run:
+# aftman add <owner>/<repo>
+# aftman add <owner>/<repo>@<version>
+# aftman add <owner>/<repo> <alias>
+
+[tools]
+rojo = "rojo-rbx/rojo@7.6.0"
+wally = "UpliftGames/wally@0.3.1"
